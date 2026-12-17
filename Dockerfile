@@ -29,7 +29,7 @@ RUN pnpm build && rm -f out/_headers
 
 # ---- runtime --------------------------------------------------------------
 # Scratch-based image: just the static-web-server binary, no shell or OS.
-FROM joseluisq/static-web-server:2.44.1 AS runner
+FROM joseluisq/static-web-server:2.44.3 AS runner
 
 LABEL org.opencontainers.image.title="sThree Browser" \
       org.opencontainers.image.description="Browse S3 buckets with credentials that never leave your device" \
